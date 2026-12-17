@@ -7,8 +7,8 @@ My code, notes, and model implementations while following Kylie Ying's [Machine 
 ### 1. Supervised Learning — Classification (`MAGIC Gamma Telescope`)
 - [x] Data loading, feature histograms & train/valid/test split
 - [x] Feature scaling (`StandardScaler`) & oversampling (`RandomOverSampler`)
-- [ ] K-Nearest Neighbors (KNN)
-- [ ] Naive Bayes
+- [x] K-Nearest Neighbors (KNN)
+- [x] Naive Bayes
 - [ ] Logistic Regression
 - [ ] Support Vector Machines (SVM)
 - [ ] Classification Neural Network (TensorFlow)
