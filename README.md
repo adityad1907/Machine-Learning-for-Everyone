@@ -9,8 +9,8 @@ My code, notes, and model implementations while following Kylie Ying's [Machine 
 - [x] Feature scaling (`StandardScaler`) & oversampling (`RandomOverSampler`)
 - [x] K-Nearest Neighbors (KNN)
 - [x] Naive Bayes
-- [ ] Logistic Regression
-- [ ] Support Vector Machines (SVM)
+- [x] Logistic Regression
+- [x] Support Vector Machines (SVM)
 - [ ] Classification Neural Network (TensorFlow)
 
 ### 2. Supervised Learning — Regression (`Seoul Bike Sharing`)
