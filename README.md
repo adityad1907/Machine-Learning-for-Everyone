@@ -11,11 +11,11 @@ My code, notes, and model implementations while following Kylie Ying's [Machine 
 - [x] Naive Bayes
 - [x] Logistic Regression
 - [x] Support Vector Machines (SVM)
-- [ ] Classification Neural Network (TensorFlow)
+- [x] Classification Neural Network (TensorFlow)
 
 ### 2. Supervised Learning — Regression (`Seoul Bike Sharing`)
-- [ ] Data cleaning & exploratory plots
-- [ ] Simple & Multiple Linear Regression
+- [x] Data cleaning & exploratory plots
+- [x] Simple & Multiple Linear Regression
 - [ ] Regression Neural Network (TensorFlow)
 
 ### 3. Unsupervised Learning (`Wheat Seeds`)
