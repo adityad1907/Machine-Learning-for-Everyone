@@ -16,7 +16,7 @@ My code, notes, and model implementations while following Kylie Ying's [Machine 
 ### 2. Supervised Learning — Regression (`Seoul Bike Sharing`)
 - [x] Data cleaning & exploratory plots
 - [x] Simple & Multiple Linear Regression
-- [ ] Regression Neural Network (TensorFlow)
+- [x] Regression Neural Network (TensorFlow)
 
 ### 3. Unsupervised Learning (`Wheat Seeds`)
 - [ ] K-Means Clustering
