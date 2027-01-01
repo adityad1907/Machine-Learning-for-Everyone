@@ -19,5 +19,5 @@ My code, notes, and model implementations while following Kylie Ying's [Machine 
 - [x] Regression Neural Network (TensorFlow)
 
 ### 3. Unsupervised Learning (`Wheat Seeds`)
-- [ ] K-Means Clustering
-- [ ] Principal Component Analysis (PCA)
+- [x] K-Means Clustering
+- [x] Principal Component Analysis (PCA)
